@@ -44,10 +44,6 @@ const formatDate = (date: string): string => {
     year: 'numeric',
   })
 }
-
-const isOverdue = (dueDate: string): boolean => {
-  return new Date(dueDate) < new Date()
-}
 </script>
 
 <template>
